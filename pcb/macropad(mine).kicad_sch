@@ -1691,10 +1691,28 @@
 		)
 	)
 	(junction
+		(at 90.17 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0a81667c-05f6-4b16-ab4e-a6a35a565ff7")
+	)
+	(junction
 		(at 177.8 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0be89ba7-97ec-4457-b3b0-4a2f280e5e2f")
+	)
+	(junction
+		(at 214.63 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0f17ecf4-1775-454d-bc3c-655126990efe")
+	)
+	(junction
+		(at 195.58 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "17e2e21e-4daf-4ae9-a564-0c857150ec39")
 	)
 	(junction
 		(at 110.49 44.45)
@@ -1739,16 +1757,46 @@
 		(uuid "6dd08ab6-a913-436e-89f2-bb1ef0d5ff7d")
 	)
 	(junction
+		(at 214.63 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "74cbf0f5-9dcf-4e39-92de-b8494f692041")
+	)
+	(junction
+		(at 252.73 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "880cf725-e96d-4314-bddc-912120a78261")
+	)
+	(junction
+		(at 233.68 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "925e4571-bced-49cb-af8d-3046f18b05f7")
+	)
+	(junction
+		(at 233.68 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a96f8abe-3432-42d7-b633-a21307e18def")
+	)
+	(junction
+		(at 195.58 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bddb224e-a385-427e-8e6f-7f051cd112df")
+	)
+	(junction
+		(at 252.73 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d1f1c859-c003-4efb-aea0-b23ef7cc7739")
+	)
+	(junction
 		(at 168.91 21.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dc724914-f3fc-41ca-b230-10ff4b1e5b80")
-	)
-	(junction
-		(at 90.17 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ea8e03a4-6f84-477b-ad9c-9da5e20a1da1")
 	)
 	(junction
 		(at 110.49 52.07)
@@ -1828,6 +1876,16 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 21.59) (xy 252.73 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20857c9f-c305-4838-ad1f-fba730ff860a")
+	)
+	(wire
+		(pts
 			(xy 27.94 57.15) (xy 27.94 35.56)
 		)
 		(stroke
@@ -1875,6 +1933,16 @@
 			(type default)
 		)
 		(uuid "2b149097-5ec9-4e72-96e6-551ad40d9732")
+	)
+	(wire
+		(pts
+			(xy 252.73 21.59) (xy 271.78 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f9bb080-4644-4b96-b100-4f915051a02b")
 	)
 	(wire
 		(pts
@@ -1938,17 +2006,27 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 76.2) (xy 19.05 76.2)
+			(xy 195.58 21.59) (xy 214.63 21.59)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "46e6915f-bfa7-4756-a35e-33866fed96c1")
+		(uuid "4d438248-73fe-4bc8-868f-02474acf1324")
 	)
 	(wire
 		(pts
-			(xy 90.17 71.12) (xy 90.17 83.82)
+			(xy 195.58 36.83) (xy 214.63 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e675cef-1485-45d3-9355-09a7f3d29495")
+	)
+	(wire
+		(pts
+			(xy 90.17 71.12) (xy 90.17 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1985,6 +2063,26 @@
 			(type default)
 		)
 		(uuid "59a905ba-b074-40f8-9c0d-423b2b20ffd7")
+	)
+	(wire
+		(pts
+			(xy 214.63 36.83) (xy 233.68 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61a12d9c-9aa6-4158-ac88-2d7801d8d474")
+	)
+	(wire
+		(pts
+			(xy 55.88 76.2) (xy 90.17 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64d15e3a-471f-4230-a33a-a12064242b6f")
 	)
 	(wire
 		(pts
@@ -2038,6 +2136,16 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 29.21) (xy 245.11 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fd00603-69ac-4551-8376-e35fa82896a9")
+	)
+	(wire
+		(pts
 			(xy 160.02 36.83) (xy 168.91 36.83)
 		)
 		(stroke
@@ -2085,6 +2193,16 @@
 			(type default)
 		)
 		(uuid "a1d7115a-14a8-4631-b369-fdd471001b75")
+	)
+	(wire
+		(pts
+			(xy 214.63 21.59) (xy 233.68 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a22b8aec-7b24-4f72-b25b-efa282b3f722")
 	)
 	(wire
 		(pts
@@ -2198,6 +2316,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 29.21) (xy 207.01 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cacbb7b2-19df-4a40-88d3-87cf0ba1eab4")
+	)
+	(wire
+		(pts
 			(xy 124.46 29.21) (xy 124.46 16.51)
 		)
 		(stroke
@@ -2268,6 +2396,16 @@
 	)
 	(wire
 		(pts
+			(xy 260.35 29.21) (xy 264.16 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc344165-07bc-43d9-970f-e66a7bde7a73")
+	)
+	(wire
+		(pts
 			(xy 113.03 83.82) (xy 113.03 68.58)
 		)
 		(stroke
@@ -2278,13 +2416,13 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 83.82) (xy 90.17 83.82)
+			(xy 222.25 29.21) (xy 226.06 29.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "df270a82-b20f-439a-8249-af5e84254126")
+		(uuid "defa4c55-5450-4408-a640-01bde37446fd")
 	)
 	(wire
 		(pts
@@ -2295,6 +2433,36 @@
 			(type default)
 		)
 		(uuid "df563c68-7385-4b98-a53c-4ae5b2664fb0")
+	)
+	(wire
+		(pts
+			(xy 252.73 36.83) (xy 271.78 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfe227c2-d9f5-4471-b036-fb6c4554e503")
+	)
+	(wire
+		(pts
+			(xy 233.68 36.83) (xy 252.73 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e238cb89-0e8d-4ac2-a74a-64625336dc71")
+	)
+	(wire
+		(pts
+			(xy 90.17 76.2) (xy 90.17 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5aaa0d1-5d0d-47e1-88c8-2cd4a4c35d86")
 	)
 	(wire
 		(pts
@@ -2385,6 +2553,94 @@
 			(type default)
 		)
 		(uuid "ff0ee22f-23c5-4481-90e8-09fa51db8385")
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 271.78 29.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "04855980-0e04-4499-8dd7-a652f8c23f34")
+		(property "Reference" "D8"
+			(at 283.21 22.7898 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 283.21 25.3298 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 273.05 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 274.32 38.735 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 271.78 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "20a17f5d-463e-4f3d-9b83-1ee5c59396e2")
+		)
+		(pin "1"
+			(uuid "8a59d2cb-8c1f-4e00-99bb-0a3db8bdb5e5")
+		)
+		(pin "3"
+			(uuid "07e58d1d-a519-4235-8b57-0a30ed61974e")
+		)
+		(pin "2"
+			(uuid "7f7ab341-2807-4f8e-817a-a664819fc109")
+		)
+		(instances
+			(project "macropad(mine)"
+				(path "/ece0b6a1-ed08-4497-8c2b-3dc545bd1d12"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
@@ -2498,7 +2754,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 179.07 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -2711,6 +2967,94 @@
 		)
 	)
 	(symbol
+		(lib_id "LED:WS2812B")
+		(at 233.68 29.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "652a4e12-707b-42a8-b9f9-c312b42b57a0")
+		(property "Reference" "D6"
+			(at 245.11 22.7898 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 245.11 25.3298 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 234.95 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 236.22 38.735 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 233.68 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "f3bcc9c0-dfe3-4dd9-b6e2-04be3c26b363")
+		)
+		(pin "1"
+			(uuid "a3b7cdfd-dac7-414b-a21a-0110a39a5f8f")
+		)
+		(pin "3"
+			(uuid "f6e09763-704c-4273-a3f3-3cb3e863548b")
+		)
+		(pin "2"
+			(uuid "e66549f7-e346-4a54-b839-8a8c9949fe38")
+		)
+		(instances
+			(project "macropad(mine)"
+				(path "/ece0b6a1-ed08-4497-8c2b-3dc545bd1d12"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 168.91 40.64 0)
 		(unit 1)
@@ -2909,7 +3253,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 196.85 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -2997,7 +3341,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 161.29 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3055,6 +3399,94 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
+		(at 252.73 29.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bfebc01b-f480-4436-bd0b-5b18875b3539")
+		(property "Reference" "D7"
+			(at 264.16 22.7898 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 264.16 25.3298 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 254 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 255.27 38.735 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 252.73 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "326dcab9-ca18-49e4-8b35-8769f275acd1")
+		)
+		(pin "1"
+			(uuid "63ad4472-c2ae-44e9-bd82-5c82a3354182")
+		)
+		(pin "3"
+			(uuid "e075c31a-97d8-4c14-8872-41b166ea28d7")
+		)
+		(pin "2"
+			(uuid "525a0634-f53e-46ce-ace2-008f3b29579a")
+		)
+		(instances
+			(project "macropad(mine)"
+				(path "/ece0b6a1-ed08-4497-8c2b-3dc545bd1d12"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
 		(at 140.97 29.21 0)
 		(unit 1)
 		(body_style 1)
@@ -3085,7 +3517,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 142.24 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3654,6 +4086,94 @@
 			(project "macropad(mine)"
 				(path "/ece0b6a1-ed08-4497-8c2b-3dc545bd1d12"
 					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 214.63 29.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e4a7ef9c-35c0-4ee4-96f3-ef82e49ca2aa")
+		(property "Reference" "D5"
+			(at 226.06 22.7898 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 226.06 25.3298 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 215.9 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 217.17 38.735 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 214.63 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "1b9d7371-ea64-45bb-8a9d-6f81d31fb393")
+		)
+		(pin "1"
+			(uuid "b7c003da-80a7-49bf-a749-ed333aba9d26")
+		)
+		(pin "3"
+			(uuid "c257410c-1572-4a07-aac0-85cba64e607f")
+		)
+		(pin "2"
+			(uuid "44c0c9ea-98af-4c6e-a3ce-0c5e3cc5e88b")
+		)
+		(instances
+			(project "macropad(mine)"
+				(path "/ece0b6a1-ed08-4497-8c2b-3dc545bd1d12"
+					(reference "D5")
 					(unit 1)
 				)
 			)
