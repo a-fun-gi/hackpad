@@ -1826,16 +1826,6 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 38.1) (xy 30.48 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "11e48a31-54bb-417c-b548-74dd788859fd")
-	)
-	(wire
-		(pts
 			(xy 168.91 17.78) (xy 168.91 21.59)
 		)
 		(stroke
@@ -1863,6 +1853,16 @@
 			(type default)
 		)
 		(uuid "1b269b8d-7bc4-474f-89d5-28c1f13f3b45")
+	)
+	(wire
+		(pts
+			(xy 55.88 83.82) (xy 19.05 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d335a79-048e-4e6b-90f8-15da48a6cd9c")
 	)
 	(wire
 		(pts
@@ -1963,6 +1963,16 @@
 			(type default)
 		)
 		(uuid "3710d804-cfe3-45e7-9a88-171aaa7771ba")
+	)
+	(wire
+		(pts
+			(xy 24.13 40.64) (xy 24.13 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3851ce3b-31c6-4fe3-bf0f-a0d0022a076b")
 	)
 	(wire
 		(pts
@@ -2186,6 +2196,26 @@
 	)
 	(wire
 		(pts
+			(xy 19.05 38.1) (xy 30.48 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c2c7ffd-5f94-4ac2-a6b8-fd4ca74d62fb")
+	)
+	(wire
+		(pts
+			(xy 24.13 81.28) (xy 55.88 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f2a82e0-a925-4fdf-993a-6134c2958509")
+	)
+	(wire
+		(pts
 			(xy 26.67 30.48) (xy 30.48 30.48)
 		)
 		(stroke
@@ -2213,6 +2243,16 @@
 			(type default)
 		)
 		(uuid "a6306a05-4489-4641-8baa-bfe54d851200")
+	)
+	(wire
+		(pts
+			(xy 19.05 83.82) (xy 19.05 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a948a52c-797a-4f04-8e01-9e3acbd8b1ec")
 	)
 	(wire
 		(pts
@@ -2246,6 +2286,16 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 40.64) (xy 24.13 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abeb5d70-bbc0-443d-8fa0-aa66dc9bd291")
+	)
+	(wire
+		(pts
 			(xy 100.33 44.45) (xy 82.55 44.45)
 		)
 		(stroke
@@ -2253,26 +2303,6 @@
 			(type default)
 		)
 		(uuid "ad3e3707-836a-4a5c-a29e-a60bfb3e7618")
-	)
-	(wire
-		(pts
-			(xy 21.59 40.64) (xy 30.48 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2736b5d-a4b1-4b4b-910c-2c512ab9b3e6")
-	)
-	(wire
-		(pts
-			(xy 21.59 78.74) (xy 21.59 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3119fe5-9e4f-4063-b79f-c48b99ee5fdf")
 	)
 	(wire
 		(pts
@@ -2353,16 +2383,6 @@
 			(type default)
 		)
 		(uuid "cf2816dd-4fa6-41bc-9a39-9b3428b27094")
-	)
-	(wire
-		(pts
-			(xy 55.88 81.28) (xy 58.42 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf956477-f0c4-40b6-9800-2b3056081bbf")
 	)
 	(wire
 		(pts
@@ -2466,16 +2486,6 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 76.2) (xy 19.05 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ea86c9c4-d3aa-432e-8979-7bb963c87346")
-	)
-	(wire
-		(pts
 			(xy 110.49 73.66) (xy 110.49 78.74)
 		)
 		(stroke
@@ -2496,13 +2506,13 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 78.74) (xy 21.59 78.74)
+			(xy 55.88 78.74) (xy 58.42 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f51d22d5-b083-46c2-8e6a-d8f3ac211d04")
+		(uuid "f3b12c1b-d3f6-497c-9584-5f242a718c34")
 	)
 	(wire
 		(pts
@@ -2890,7 +2900,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 58.42 81.28 0)
+		(at 58.42 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2901,7 +2911,7 @@
 		(fields_autoplaced yes)
 		(uuid "6273ecb6-3321-4d25-ac20-6840696ad090")
 		(property "Reference" "#PWR06"
-			(at 58.42 85.09 0)
+			(at 58.42 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2912,7 +2922,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 58.42 76.2 0)
+			(at 58.42 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2922,7 +2932,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 81.28 0)
+			(at 58.42 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2933,7 +2943,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 81.28 0)
+			(at 58.42 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2944,7 +2954,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 58.42 81.28 0)
+			(at 58.42 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
