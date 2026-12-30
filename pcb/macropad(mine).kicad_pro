@@ -70,7 +70,48 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "pth_inside_courtyard|143750000|71800000|55efb2c8-dd16-4f94-b99a-f36c6eb0ee70|e19e65d8-b1f1-47db-8fd4-01c9f25e88fd",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|143750000|74340000|831ed309-d012-4906-9e3b-985b882b8b07|e19e65d8-b1f1-47db-8fd4-01c9f25e88fd",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|143750000|76880000|1fd7c2fb-293f-4856-adfc-102e6d309c0f|e19e65d8-b1f1-47db-8fd4-01c9f25e88fd",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|143750000|79420000|6000a02e-ec31-4943-b857-2f82e054cc2b|e19e65d8-b1f1-47db-8fd4-01c9f25e88fd",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|143750000|81960000|e94b1343-99b4-4081-8faf-8b1dd1ec9e4d|e19e65d8-b1f1-47db-8fd4-01c9f25e88fd",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|159000000|71800000|38db436a-7d8c-4589-96af-7a1d2f868327|e19e65d8-b1f1-47db-8fd4-01c9f25e88fd",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|159000000|74340000|60210ea1-4879-4572-aa53-70c7635e21f5|e19e65d8-b1f1-47db-8fd4-01c9f25e88fd",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|159000000|76880000|1e0e6e1d-0975-4aa5-a1ae-d5c967727d5a|e19e65d8-b1f1-47db-8fd4-01c9f25e88fd",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|159000000|79420000|77165dd4-276d-4f4f-9a72-8a6fe68b09da|e19e65d8-b1f1-47db-8fd4-01c9f25e88fd",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|159000000|81960000|e114fb0d-9490-42f9-87a3-d16bf0e04164|e19e65d8-b1f1-47db-8fd4-01c9f25e88fd",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -142,7 +183,7 @@
         "max_error": 0.005,
         "min_clearance": 0.0,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_copper_edge_clearance": 0.2,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
