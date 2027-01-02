@@ -1,6 +1,6 @@
 # potatopad
 
-<img width="1311" height="843" alt="image" src="https://github.com/user-attachments/assets/aa5c6694-38fc-4f42-837a-ddcf2a7ff5fb" />
+![alt](../assets/model.png)
 
 *A short description of the keyboard/project*
 
