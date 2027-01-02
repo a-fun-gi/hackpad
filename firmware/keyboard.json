@@ -1,0 +1,63 @@
+{
+    "manufacturer": "Gavin Schultz",
+    "keyboard_name": "potatopad",
+    "maintainer": "a-fun-gi",
+    "usb": {
+        "vid": "0xFEED",
+        "pid": "0x0001",
+        "device_version": "0.0.1"
+    },
+    "processor": "RP2040",
+    "bootloader": "rp2040",
+    "board": "GENERIC_RP_RP2040",
+    "features": {
+        "bootmagic": true,
+        "encoder": true,
+        "extrakey": true,
+        "nkro": true,
+        "oled": true,
+        "rgblight": true
+    },
+    "diode_direction": "COL2ROW",
+    "matrix_pins": {
+        "direct": [
+            ["GP3", "GP4", "GP2", "GP29"]
+        ]
+    },
+    "encoder": {
+        "rotary": [
+            { "pin_a": "GP1", "pin_b": "GP0" }
+        ]
+    },
+    "ws2812": {
+        "driver": "vendor",
+        "pin": "GP27"
+    },
+    "rgblight": {
+        "led_count": 8,
+        "brightness_steps": 16,
+        "max_brightness": 180,
+        "default": {
+            "animation": "rainbow_swirl",
+            "hue": 120,
+            "sat": 255,
+            "val": 150
+        },
+        "animations": {
+            "breathing": true,
+            "rainbow_mood": true,
+            "rainbow_swirl": true,
+            "static_gradient": true
+        }
+    },
+    "layouts": {
+        "LAYOUT": {
+            "layout": [
+                { "matrix": [0, 0], "x": 0, "y": 0 },
+                { "matrix": [0, 1], "x": 1, "y": 0 },
+                { "matrix": [0, 2], "x": 2, "y": 0 },
+                { "matrix": [0, 3], "x": 3, "y": 0 }
+            ]
+        }
+    }
+}
